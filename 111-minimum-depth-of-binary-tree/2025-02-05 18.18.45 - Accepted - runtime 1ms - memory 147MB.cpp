@@ -18,7 +18,8 @@ public:
         
         int right = minDepth(root->right);
         
-        if (!root->left || !root->right) 
+        if (!root->left || !root->right)
+            
           return max(left, right) + 1;
         return 1+ min(left, right );
     }
