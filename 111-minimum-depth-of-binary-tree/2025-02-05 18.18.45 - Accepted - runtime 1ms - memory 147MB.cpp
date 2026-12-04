@@ -21,6 +21,7 @@ public:
         if (!root->left || !root->right)
             
           return max(left, right) + 1;
+        
         return 1+ min(left, right );
     }
 };
